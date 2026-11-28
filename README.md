@@ -50,7 +50,7 @@ Mau diskusi backend, Linux, atau AI? Hubungi gue lewat salah satu kanal ini:
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:azizhehe01@gmail.com)
 
 ### Yang lagi gue putar: *Quarter Life Crisis*
-> *ini rekomen lagu buat lo yang lagi di fase 20an buat nememin kegokilan hidup lo* ☕
+> *ini rekomen lagu buat lo yang lagi di fase 20an buat nemenin kegokilan hidup lo* ☕
 
 <div align="center">
   <a href="https://open.spotify.com/track/62Vz24WH66GYadBPFJKwT7?si=4c31d7caf02845ca" target="_blank">
